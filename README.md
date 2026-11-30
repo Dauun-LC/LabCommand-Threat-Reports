@@ -13,4 +13,4 @@ Published for educational and defensive purposes. These are my own analyses and 
 represent any employer. IP addresses are partially redacted. Findings are "consistent with"
 observed behavior, not confirmed attribution.
 
-Method: see [Log-Analysis-Playbook-](https://github.com/Dauun-LC/Log-Analysis-Playbook-)
+Method: see [Log-Analysis-Playbook-](https://github.com/Dauun-LC/Log-Analysis-Playbook)
